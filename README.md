@@ -60,7 +60,7 @@ This project introduces a **dynamic, data-driven decision system** that:
 
 ---
 
-### 🔍 4. Explainable AI (SHAP)
+### 🔍 4. Explainable Features (SHAP)
 - Identifies **top drivers of risk**
 - Explains predictions at:
   - Individual applicant level
